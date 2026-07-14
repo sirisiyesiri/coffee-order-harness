@@ -1,0 +1,14 @@
+.activity.log
+.env
+.env.*
+!.env.example
+build/
+dist/
+coverage/
+node_modules/
+.gradle/
+.idea/
+.vscode/
+*.log
+.DS_Store
+
