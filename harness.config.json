@@ -1,0 +1,15 @@
+{
+  "projectName": "coffee-order",
+  "defaultBranch": "main",
+  "commands": {
+    "build": ".\\gradlew.bat build",
+    "test": ".\\gradlew.bat test",
+    "compile": ".\\gradlew.bat compileJava"
+  },
+  "workflow": {
+    "humanGate": true,
+    "maxAttempts": 3,
+    "autoCommit": false,
+    "autoMerge": false
+  }
+}
